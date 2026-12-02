@@ -150,61 +150,58 @@
           </p>
         </article>
 
-        <!-- 1889 PAPUS / ORDRE MARTINISTE SEAL (WHITE GROUND, DASHED HEXAGON, INTERLACED WHITE UPWARD & BLACK DOWNWARD BANDS, WHITE CROSS) -->
+        <!-- 1889 PAPUS / ORDRE MARTINISTE SEAL (MATCHING STANDARD MARTINISM SVG) -->
         <article class="card">
           <div style="text-align: center; margin-bottom: 1rem;">
             <svg viewBox="0 0 240 240" width="220" height="220" role="img" aria-label="1889 Papus and Stanislas de Guaita Ordre Martiniste Pantacle" style="max-width: 100%; height: auto;">
               <defs>
                 <clipPath id="om-1889-clip">
-                  <circle cx="120" cy="120" r="108" />
+                  <circle cx="120" cy="120" r="105" />
                 </clipPath>
-                <!-- Clip paths for alternating over/under interlacement of the downward black triangle -->
-                <clipPath id="weave-over-left">
-                  <polygon points="20,10 120,10 120,120 20,120" />
+                <!-- Clip paths matching exact Martinism_black weave (black downward over on top-left & bottom-right; white upward over on top-right & bottom-left) -->
+                <clipPath id="weave-black-top-left">
+                  <polygon points="30,30 120,30 120,120 30,120" />
                 </clipPath>
-                <clipPath id="weave-over-bottom-right">
-                  <polygon points="120,120 220,120 220,230 120,230" />
+                <clipPath id="weave-black-bottom-right">
+                  <polygon points="120,120 210,120 210,210 120,210" />
                 </clipPath>
               </defs>
               <!-- White Interior Disk -->
-              <circle cx="120" cy="120" r="108" fill="#ffffff" />
+              <circle cx="120" cy="120" r="105" fill="#ffffff" />
               <g clip-path="url(#om-1889-clip)">
-                <!-- Dashed Black Hexagon enclosing the Hexagram -->
-                <polygon points="214.0,120.0 167.0,201.4 73.0,201.4 26.0,120.0 73.0,38.6 167.0,38.6" fill="none" stroke="#111111" stroke-width="3" stroke-dasharray="7,5" />
+                <!-- Thin Black Crosshair Lines spanning edge to edge behind the hexagram -->
+                <line x1="120" y1="12" x2="120" y2="228" stroke="#111111" stroke-width="3.5" />
+                <line x1="12" y1="120" x2="228" y2="120" stroke="#111111" stroke-width="3.5" />
 
-                <!-- Base Layer: Downward-Pointing Solid Black Band Triangle -->
-                <polygon points="120.0,224.0 30.0,68.0 210.0,68.0" fill="none" stroke="#111111" stroke-width="11" stroke-linejoin="miter" />
+                <!-- Dashed Black Flat-Top/Bottom Hexagon (radius 102, vertices at 0, 60, 120, 180, 240, 300 deg) -->
+                <polygon points="222.0,120.0 171.0,208.3 69.0,208.3 18.0,120.0 69.0,31.7 171.0,31.7" fill="none" stroke="#111111" stroke-width="4" stroke-dasharray="4.5,4.5" />
 
-                <!-- Middle Layer: Upward-Pointing White Band Triangle (with Black Outline) -->
-                <polygon points="120.0,16.0 210.0,172.0 30.0,172.0" fill="none" stroke="#111111" stroke-width="11" stroke-linejoin="miter" />
-                <polygon points="120.0,16.0 210.0,172.0 30.0,172.0" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="miter" />
+                <!-- Base Layer: Downward-Pointing Solid Black Band Triangle (tips touch top/bottom edges of hexagon at y=31.7 and y=208.3) -->
+                <polygon points="120.0,208.3 43.5,75.8 196.5,75.8" fill="none" stroke="#111111" stroke-width="11.5" stroke-linejoin="miter" />
 
-                <!-- Over-passes for alternating interlacement of the Downward Black Triangle (thin white outer guard so crossings read cleanly) -->
-                <g clip-path="url(#weave-over-left)">
-                  <polygon points="120.0,224.0 30.0,68.0 210.0,68.0" fill="none" stroke="#ffffff" stroke-width="14.5" stroke-linejoin="miter" />
-                  <polygon points="120.0,224.0 30.0,68.0 210.0,68.0" fill="none" stroke="#111111" stroke-width="11" stroke-linejoin="miter" />
+                <!-- Middle Layer: Upward-Pointing White Band Triangle (with Black Borders) -->
+                <polygon points="120.0,31.7 196.5,164.2 43.5,164.2" fill="none" stroke="#111111" stroke-width="11.5" stroke-linejoin="miter" />
+                <polygon points="120.0,31.7 196.5,164.2 43.5,164.2" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linejoin="miter" />
+
+                <!-- Over-passes for alternating interlacement of the Downward Black Triangle -->
+                <g clip-path="url(#weave-black-top-left)">
+                  <polygon points="120.0,208.3 43.5,75.8 196.5,75.8" fill="none" stroke="#111111" stroke-width="11.5" stroke-linejoin="miter" />
                 </g>
-                <g clip-path="url(#weave-over-bottom-right)">
-                  <polygon points="120.0,224.0 30.0,68.0 210.0,68.0" fill="none" stroke="#ffffff" stroke-width="14.5" stroke-linejoin="miter" />
-                  <polygon points="120.0,224.0 30.0,68.0 210.0,68.0" fill="none" stroke="#111111" stroke-width="11" stroke-linejoin="miter" />
+                <g clip-path="url(#weave-black-bottom-right)">
+                  <polygon points="120.0,208.3 43.5,75.8 196.5,75.8" fill="none" stroke="#111111" stroke-width="11.5" stroke-linejoin="miter" />
                 </g>
-
-                <!-- Equal-Armed White Cross outlined in Black spanning the circle -->
-                <rect x="108" y="6" width="24" height="228" fill="#ffffff" stroke="#111111" stroke-width="3" />
-                <rect x="6" y="108" width="228" height="24" fill="#ffffff" stroke="#111111" stroke-width="3" />
-                <rect x="109.5" y="109.5" width="21" height="21" fill="#ffffff" />
               </g>
-              <!-- Solid Black Outer Ring -->
-              <circle cx="120" cy="120" r="108" fill="none" stroke="#111111" stroke-width="6" />
+              <!-- Thick Solid Black Outer Ring -->
+              <circle cx="120" cy="120" r="105" fill="none" stroke="#111111" stroke-width="13" />
             </svg>
           </div>
           <h3>2. The 1889 <em>Ordre Martiniste</em> Seal</h3>
           <p class="meta">Papus &amp; Stanislas de Guaita &bull; French Revival (1889)</p>
           <p>
-            During the 1888&ndash;1891 French Esoteric Revival, Gérard Encausse (Papus) and Stanislas de Guaita codified the recognizable lodge seal: a white field within a black ring, containing a <strong>black dashed hexagon</strong> around an <strong>interlaced upward white triangle and downward black triangle</strong>, traversed by a broad white equal-armed cross.
+            During the 1888&ndash;1891 French Esoteric Revival, Gérard Encausse (Papus) and Stanislas de Guaita codified the recognizable lodge seal: a thick black ring enclosing a white field quartered by thin crosshairs, a <strong>black dashed hexagon</strong>, and an <strong>interlaced upward white triangle and downward black triangle</strong>.
           </p>
           <p>
-            <strong>O.M.P.L. Evolution:</strong> The O.M.P.L. retains this white interior field, dashed hexagon (<em>The Grand Dream</em>), and woven hollow-band hexagram, while rendering the hexagram in a <strong>crimson-to-cobalt gradient</strong> (Fire and Water), inverting the cross beneath it, and seating the amber <strong>Mercury glyph</strong> at the centre.
+            <strong>O.M.P.L. Evolution:</strong> The O.M.P.L. retains this white interior field, dashed hexagon (<em>The Grand Dream</em>), and woven hollow-band hexagram, while rendering the hexagram in a <strong>crimson-to-cobalt gradient</strong> (Fire and Water), containing the cross within the hexagon, and seating the amber <strong>Mercury glyph</strong> at the centre.
           </p>
         </article>
 
@@ -273,10 +270,10 @@
             </tr>
             <tr>
               <td><strong>Ordre Martiniste (1889)</strong><br /><span class="sub">Papus &amp; Guaita</span></td>
-              <td>Solid Black Circle &amp; White Field</td>
+              <td>Thick Black Ring &amp; White Field</td>
               <td>Dashed Black Hexagon enclosing Interlaced White Upward &amp; Black Downward Hexagram</td>
-              <td>Full-Span White Equal-Armed Cross</td>
-              <td>Solid White Cross Centre</td>
+              <td>Full-Span Thin Black Crosshair Lines</td>
+              <td>Crosshair Intersection</td>
             </tr>
             <tr>
               <td><strong>Golden Dawn (1888)</strong><br /><span class="sub">Earth Pentacle</span></td>
