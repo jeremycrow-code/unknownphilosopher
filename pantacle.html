@@ -115,42 +115,43 @@
       </p>
 
       <div class="grid-3">
-        <!-- 1775 SAINT-MARTIN ORIGINAL (SVG) -->
+        <!-- 1775 SAINT-MARTIN ORIGINAL (EXACT SVG MATCHING 1775 PLATE) -->
         <article class="card">
           <div style="text-align: center; margin-bottom: 1rem;">
             <svg viewBox="0 0 240 240" width="220" height="220" role="img" aria-label="Louis-Claude de Saint-Martin 1775 Universal Pantacle Diagram" style="max-width: 100%; height: auto;">
               <defs>
                 <clipPath id="lcsm-1775-clip">
-                  <circle cx="120" cy="120" r="108" />
+                  <circle cx="120" cy="120" r="106" />
                 </clipPath>
               </defs>
               <!-- White Interior Disk -->
-              <circle cx="120" cy="120" r="108" fill="#ffffff" />
+              <circle cx="120" cy="120" r="106" fill="#ffffff" />
               <g clip-path="url(#lcsm-1775-clip)">
-                <!-- Dashed Black Hexagram (Upright & Inverted Triangles) -->
-                <polygon points="120.0,14.0 211.8,173.0 28.2,173.0" fill="none" stroke="#111111" stroke-width="3.5" stroke-dasharray="8,5" />
-                <polygon points="120.0,226.0 28.2,67.0 211.8,67.0" fill="none" stroke="#111111" stroke-width="3.5" stroke-dasharray="8,5" />
-                <!-- Broad White Equal-Armed Cross with Black Borders -->
-                <rect x="106" y="6" width="28" height="228" fill="#ffffff" stroke="#111111" stroke-width="3.5" />
-                <rect x="6" y="106" width="228" height="28" fill="#ffffff" stroke="#111111" stroke-width="3.5" />
-                <!-- Open White Center Intersection -->
-                <rect x="108" y="108" width="24" height="24" fill="#ffffff" />
+                <!-- Bottom Layer: Dashed Diagonal Line from Bottom-Left to Upper-Right passing UNDER the cross -->
+                <line x1="28.2" y1="173.0" x2="211.8" y2="67.0" stroke="#111111" stroke-width="3.5" stroke-dasharray="7,5" />
+
+                <!-- Middle Layer: Single Seamless Equal-Armed White Cross with Black Border (no interior crossing lines) -->
+                <path d="M 106,6 H 134 V 106 H 234 V 134 H 134 V 234 H 106 V 134 H 6 V 106 H 106 Z" fill="#ffffff" stroke="#111111" stroke-width="3.5" stroke-linejoin="miter" />
+
+                <!-- Top Layer: Dashed Black Hexagram passing OVER the cross -->
+                <polygon points="120.0,14.0 211.8,173.0 28.2,173.0" fill="none" stroke="#111111" stroke-width="3.5" stroke-dasharray="7,4.5" />
+                <polygon points="120.0,226.0 28.2,67.0 211.8,67.0" fill="none" stroke="#111111" stroke-width="3.5" stroke-dasharray="7,4.5" />
               </g>
-              <!-- Solid Black Outer Ring -->
-              <circle cx="120" cy="120" r="108" fill="none" stroke="#111111" stroke-width="6" />
+              <!-- Thick Solid Black Outer Ring -->
+              <circle cx="120" cy="120" r="106" fill="none" stroke="#111111" stroke-width="10" />
             </svg>
           </div>
           <h3>1. Saint-Martin's 1775 Diagram</h3>
           <p class="meta">Louis-Claude de Saint-Martin &bull; <em>Des Erreurs et de la Vérité</em> (1775)</p>
           <p>
-            In Saint-Martin's original 18th-century plate, a solid black outer circle encloses a white field traversed by a broad white <strong>equal-armed cross</strong> (representing the Divine Quaternity and the fourfold law of manifestation) superimposed over a <strong>dashed hexagram</strong>, without an enclosing hexagon. The dashed lines signify the porous, imperfect state of fallen material nature awaiting spiritual reintegration.
+            In Saint-Martin's original 18th-century plate, a solid black outer circle encloses a white field traversed by a unified white <strong>equal-armed cross</strong> (the Divine Quaternity), with a <strong>dashed hexagram</strong> passing over it and a dashed diagonal axis running from bottom-left to upper-right beneath it, without an enclosing hexagon. The dashed lines signify the porous, imperfect state of fallen material nature awaiting spiritual reintegration.
           </p>
           <p>
             <strong>Historical Progression:</strong> Later Martinist revivals solidified the hexagram into interlaced white and black bands and introduced the outer dashed hexagon, a structural convention retained and given explicit cosmological meaning in the O.M.P.L. emblem.
           </p>
         </article>
 
-        <!-- 1889 PAPUS / ORDRE MARTINISTE SEAL (MATCHING STANDARD MARTINISM SVG) -->
+        <!-- 1889 PAPUS / ORDRE MARTINISTE SEAL -->
         <article class="card">
           <div style="text-align: center; margin-bottom: 1rem;">
             <svg viewBox="0 0 240 240" width="220" height="220" role="img" aria-label="1889 Papus and Stanislas de Guaita Ordre Martiniste Pantacle" style="max-width: 100%; height: auto;">
@@ -158,7 +159,6 @@
                 <clipPath id="om-1889-clip">
                   <circle cx="120" cy="120" r="105" />
                 </clipPath>
-                <!-- Clip paths matching exact Martinism_black weave (black downward over on top-left & bottom-right; white upward over on top-right & bottom-left) -->
                 <clipPath id="weave-black-top-left">
                   <polygon points="30,30 120,30 120,120 30,120" />
                 </clipPath>
@@ -173,10 +173,10 @@
                 <line x1="120" y1="12" x2="120" y2="228" stroke="#111111" stroke-width="3.5" />
                 <line x1="12" y1="120" x2="228" y2="120" stroke="#111111" stroke-width="3.5" />
 
-                <!-- Dashed Black Flat-Top/Bottom Hexagon (radius 102, vertices at 0, 60, 120, 180, 240, 300 deg) -->
+                <!-- Dashed Black Flat-Top/Bottom Hexagon -->
                 <polygon points="222.0,120.0 171.0,208.3 69.0,208.3 18.0,120.0 69.0,31.7 171.0,31.7" fill="none" stroke="#111111" stroke-width="4" stroke-dasharray="4.5,4.5" />
 
-                <!-- Base Layer: Downward-Pointing Solid Black Band Triangle (tips touch top/bottom edges of hexagon at y=31.7 and y=208.3) -->
+                <!-- Base Layer: Downward-Pointing Solid Black Band Triangle -->
                 <polygon points="120.0,208.3 43.5,75.8 196.5,75.8" fill="none" stroke="#111111" stroke-width="11.5" stroke-linejoin="miter" />
 
                 <!-- Middle Layer: Upward-Pointing White Band Triangle (with Black Borders) -->
@@ -264,8 +264,8 @@
             <tr>
               <td><strong>Saint-Martin (1775)</strong><br /><span class="sub"><em>Des Erreurs et de la Vérité</em></span></td>
               <td>Solid Black Circle &amp; White Field</td>
-              <td>No Hexagon; Dashed Line Hexagram (Unreintegrated Matter)</td>
-              <td>Broad White Equal-Armed Cross</td>
+              <td>No Hexagon; Dashed Line Hexagram over Cross &amp; Diagonal Axis</td>
+              <td>Unified White Equal-Armed Cross</td>
               <td>Open White Intersection</td>
             </tr>
             <tr>
